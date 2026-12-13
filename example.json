@@ -1,0 +1,47 @@
+{
+  "records": [
+    {
+      "id": 1,
+      "name": "Update draft",
+      "cost": 4,
+      "status": "Pending",
+      "reason": "Write requires human review",
+      "rules": {
+        "limit": 10,
+        "mode": "Review"
+      },
+      "total": 0,
+      "prev": "origin",
+      "digest": "b2f96e91a97ebacf77eb3220588c78d501219f0656ee1f33efad218efc694051"
+    },
+    {
+      "id": 2,
+      "name": "Render report",
+      "cost": 9,
+      "status": "Allowed",
+      "reason": "Within budget",
+      "rules": {
+        "limit": 10,
+        "mode": "Review"
+      },
+      "total": 9,
+      "prev": "b2f96e91a97ebacf77eb3220588c78d501219f0656ee1f33efad218efc694051",
+      "digest": "a32e2bdacf32a78d8423ea787ab05ad05ede00ab4a1b6f0aa14c294c8b061cba"
+    },
+    {
+      "id": 1,
+      "name": "Update draft",
+      "cost": 4,
+      "status": "Denied",
+      "reason": "Budget exceeded · 9 + 4 > 10",
+      "rules": {
+        "limit": 10,
+        "mode": "Review"
+      },
+      "total": 9,
+      "prev": "a32e2bdacf32a78d8423ea787ab05ad05ede00ab4a1b6f0aa14c294c8b061cba",
+      "digest": "010d2ba0d5160a4633512ffc50b27b881f9a5bd16f805ccb3ed493cb10653867"
+    }
+  ],
+  "head": "010d2ba0d5160a4633512ffc50b27b881f9a5bd16f805ccb3ed493cb10653867"
+}

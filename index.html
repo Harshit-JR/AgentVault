@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'">
+<title>AgentVault · Overview</title>
+<link rel="stylesheet" href="/ui.css"><script defer src="/app.js"></script>
+</head>
+<body>
+<aside>
+<div class="brand"><svg width="37" height="40" viewBox="0 0 40 44" aria-hidden="true"><path d="M2 11 20 1l18 10-8 5-10-6-10 6Z" fill="#96eeff"/><path d="M2 15l8 5v4l6 4V17l8-5v30L2 29Z" fill="#558bff"/><path d="M28 21l10-6v14L28 36Z" fill="#b2cfff"/></svg>AgentVault</div>
+<div class="label">Workspace</div>
+<nav id="nav" aria-label="Workspace"></nav>
+<div id="rail"><div class="label">Session budget</div><div id="budget"></div></div>
+<div class="foot"><span class="dot"></span> Local gateway <small>Fictional tools only</small></div>
+</aside>
+<main>
+<header><div class="flex"><select id="sessions" title="Switch between recent sessions on this browser" aria-label="Recent sessions"></select><span class="muted"> / </span><b id="page"></b></div>
+<div class="flex"><button id="refresh" title="Refresh session" aria-label="Refresh session"></button><button id="reset">New session</button></div></header>
+<div id="notice" role="status" hidden></div>
+<div id="view">Connecting to your local gateway…</div>
+</main>
+</body></html>
