@@ -43,7 +43,7 @@ The second command uses the bundled example's final digest. For your own checkpo
 
 The browser submits fixture IDs to a loopback Python HTTP server. SQLite BEGIN IMMEDIATE serializes state checks and updates. Each decision includes a policy snapshot. Settings changes alone are outside the chain. Repeated decisions for resolved IDs have no effect. Separate proposals are separate actions. Fixed private fields are excluded from the decision log.
 
-The local neural classifier is real. Tool effects, credits and reviewer identities are simulated. This is a single-user local application. Tabs can share a session. Earlier sessions remain in sessions.sqlite. Do not distribute the database or host the folder publicly. No account authentication, independent log custodian, hosted model or sponsor services. Space Grotesk is embedded under the included font license. Codex authored code, tests, design and draft materials for Harshit's selected concept.
+The local neural classifier is real. Tool effects, credits and reviewer identities are simulated. This is a single-user local application. Tabs can share a session. Earlier sessions remain in sessions.sqlite. Do not distribute the database or host the folder publicly. No account authentication, independent log custodian, hosted model or sponsor services. Space Grotesk is embedded under the included font license.
 
 ## Tests
 
